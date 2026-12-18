@@ -1,1 +1,388 @@
-date,model,ledger,sport,event_id,market,side,odds_taken,closing_odds,stake,result,pnl,clv_pct,logged_before_start
+date,model,ledger,sport,event_id,market,side,p_taken,p_close,stake,result,pnl,clv_pct,logged_before_start,p_close_basis
+20261104,ICM-LEAN,models,CFB/NCAAM,401920798:home;401902276:home;401866457:away;401917513:home,parlay,Auburn Tigers + Butler Bulldogs + Toledo Rockets + Santa Clara Broncos,,0.8480118268125,0.005,1.0,0.00046,,True,"kalshi close, de-vigged mid"
+20261104,ICM-LEAN,models,CFB/NCAAM,401920798:home;401902276:home;401866457:away;401917513:home;401918052:home,parlay,Auburn Tigers + Butler Bulldogs + Toledo Rockets + Santa Clara Broncos + California Golden Bears,,0.7844109398015625,0.005,1.0,0.00076,,True,"kalshi close, de-vigged mid"
+20261105,ICM-LEAN,models,NCAAM,401909739:home;401916287:home;401925754:home;401909491:home,parlay,Arizona Wildcats + Indiana Hoosiers + Michigan State Spartans + Creighton Bluejays,,,0.005,1.0,6e-05,,True,"kalshi close, de-vigged mid"
+20261105,ICM-LEAN,models,NCAAM,401909739:home;401916287:home;401925754:home;401909491:home;401921133:home,parlay,Arizona Wildcats + Indiana Hoosiers + Michigan State Spartans + Creighton Bluejays + Texas Tech Red Raiders,,,0.005,1.0,0.00012,,True,"kalshi close, de-vigged mid"
+20261106,ICM-LEAN,models,NCAAM,401909772:home;401920072:home;401909523:home;401921767:home,parlay,Iowa State Cyclones + George Mason Patriots + Marquette Golden Eagles + West Virginia Mountaineers,,,0.005,1.0,9e-05,,True,"kalshi close, de-vigged mid"
+20261106,ICM-LEAN,models,NCAAM,401909772:home;401920072:home;401909523:home;401921767:home;401906758:home,parlay,Iowa State Cyclones + George Mason Patriots + Marquette Golden Eagles + West Virginia Mountaineers + Alabama Crimson Tide,,,0.005,1.0,0.00014,,True,"kalshi close, de-vigged mid"
+20261107,ICM-LEAN,models,NCAAM,401929293:home;401924895:home;401928788:home;401911345:home,parlay,Utah State Aggies + New Mexico Lobos + Gonzaga Bulldogs + Grand Canyon Lopes,,,0.005,1.0,0.00023,,True,"kalshi close, de-vigged mid"
+20261107,ICM-LEAN,models,NCAAM,401929293:home;401924895:home;401928788:home;401911345:home;401911186:home,parlay,Utah State Aggies + New Mexico Lobos + Gonzaga Bulldogs + Grand Canyon Lopes + Dayton Flyers,,,0.005,0.0,-0.005,,True,"kalshi close, de-vigged mid"
+20261108,ICM-LEAN,models,NCAAM/NCAAW,401924646:home;401918053:away;401921820:home;401912991:away,parlay,St. John's Red Storm + Houston Cougars + South Carolina Gamecocks + Alabama Crimson Tide,,0.8133781556249999,0.005,1.0,0.00074,,True,"kalshi close, de-vigged mid"
+20261108,ICM-LEAN,models,NCAAM/NCAAW,401924646:home;401918053:away;401921820:home;401912991:away;401906089:home,parlay,St. John's Red Storm + Houston Cougars + South Carolina Gamecocks + Alabama Crimson Tide + South Carolina Gamecocks,,0.752374793953125,0.005,1.0,0.00146,,True,"kalshi close, de-vigged mid"
+20261109,ICM-LEAN,models,NCAAM,401925681:home;401906849:home;401921815:home;401906759:home,parlay,Notre Dame Fighting Irish + Tennessee Volunteers + Missouri Tigers + Alabama Crimson Tide,,,0.005,1.0,2e-05,,True,"kalshi close, de-vigged mid"
+20261109,ICM-LEAN,models,NCAAM,401925681:home;401906849:home;401921815:home;401906759:home;401921810:home,parlay,Notre Dame Fighting Irish + Tennessee Volunteers + Missouri Tigers + Alabama Crimson Tide + LSU Tigers,,,0.005,1.0,3e-05,,True,"kalshi close, de-vigged mid"
+20261109,ICM-SHADOW,models,CFB/NBA/NCAAM/NCAAW,401911010:home;401866458:away;401918902:away;401909958:away,parlay,Bowling Green Falcons + Western Michigan Broncos + Oregon Ducks + San Antonio Spurs,0.4965510990539353,0.4781523717,0.0,0.0,-0.0,-0.018398727353935274,True,"kalshi close, de-vigged mid"
+20261110,ICM-SHADOW,models,CFB/NBA/NCAAM,401921755:home;401913101:home;401909960:home;401866458:away,parlay,UCF Knights + North Carolina Tar Heels + New York Knicks + Western Michigan Broncos,0.6758871018211404,0.6136496146125,0.0,1.0,0.0,-0.06223748720864042,True,"kalshi close, de-vigged mid"
+20261111,ICM-SHADOW,models,NBA/NCAAM,401928814:home;401909969:away;401921286:away;401911519:home,parlay,Boise State Broncos + San Antonio Spurs + Furman Paladins + UC Davis Aggies,0.6909581646423751,0.6468897872250001,0.0,1.0,0.0,-0.044068377417375015,True,"kalshi close, de-vigged mid"
+20261112,ICM-SHADOW,models,NCAAM,401920073:home;401920566:home;401925631:away;401921086:home,parlay,George Mason Patriots + Towson Tigers + Bradley Braves + UMBC Retrievers,0.5258881330309902,0.545970549375,0.0,1.0,0.0,0.020082416344009757,True,"kalshi close, de-vigged mid"
+20261113,ICM-SHADOW,models,CFB/NBA/NCAAM,401871061:home;401909301:home;401927363:home;401856883:home,parlay,Liberty Flames + Houston Rockets + Drake Bulldogs + Georgia Bulldogs,0.7096463585434175,0.655242365625,0.0,1.0,0.0,-0.054403992918417465,True,"kalshi close, de-vigged mid"
+20261113,ICM-SHADOW,models,CFB/NCAAM,401858299:home;401858525:away;401864539:home;401858297:home;401929199:home,parlay,Virginia Tech Hokies + Nebraska Cornhuskers + New Mexico Lobos + Clemson Tigers + Texas State Bobcats,0.4767385572446753,0.4837489403906249,0.0,0.0,-0.0,0.007010383145949595,True,"kalshi close, de-vigged mid"
+20261114,ICM-SHADOW,models,CFB/NCAAM,401917528:home;401911264:home;401871061:home;401911276:home,parlay,Seattle U Redhawks + St. Bonaventure Bonnies + Liberty Flames + Duquesne Dukes,0.7916259238929243,0.7483189296875001,0.0,1.0,0.0,-0.043306994205424165,True,"kalshi close, de-vigged mid"
+20261114,ICM-SHADOW,models,CFB/NBA/NCAAM,401920074:home;401909984:home;401917951:home;401858299:home;401858525:away,parlay,George Mason Patriots + Minnesota Timberwolves + Wichita State Shockers + Virginia Tech Hokies + Nebraska Cornhuskers,0.5677275323191942,0.507608329921875,0.0,0.0,-0.0,-0.06011920239731916,True,"kalshi close, de-vigged mid"
+20261115,ICM-SHADOW,models,NBA/NCAAM,401917528:home;401911017:home;401911472:home;401909993:away,parlay,Seattle U Redhawks + Buffalo Bulls + San José State Spartans + Oklahoma City Thunder,0.6402330612856929,0.612949543375,0.0,1.0,0.0,-0.027283517910692945,True,"kalshi close, de-vigged mid"
+20261116,ICM-SHADOW,models,NBA/NCAAM,401909798:home;401929192:home;401927364:home;401909997:away,parlay,Kansas State Wildcats + Oregon State Beavers + Drake Bulldogs + Philadelphia 76ers,0.5065954469087335,0.4426199268750001,0.0,0.0,-0.0,-0.06397552003373336,True,"kalshi close, de-vigged mid"
+20261116,ICM-SHADOW,models,CFB/NCAAM,401909798:home;401929192:home;401866465:home;401927364:home,parlay,Kansas State Wildcats + Oregon State Beavers + Western Michigan Broncos + Drake Bulldogs,0.6445593028232273,0.589050579375,0.0,0.0,-0.0,-0.055508723448227215,True,"kalshi close, de-vigged mid"
+20261117,ICM-PARLAY,models,NCAAM,401924941:away;401927388:home;401911198:away;401927381:home,parlay,Akron Zips + Northern Iowa Panthers + Fordham Rams + Murray State Racers,0.6175953079178885,0.591884791875,0.01,0.0,-0.01,-0.025710516042888543,True,"kalshi close, de-vigged mid"
+20261118,ICM-PARLAY,models,NCAAM,401917181:home;401929420:home;401921141:home;401909762:home,parlay,Penn State Nittany Lions + UTSA Roadrunners + South Carolina Gamecocks + Colorado Buffaloes,0.7864563725958433,0.7240084843750001,0.01,0.0,-0.01,-0.06244788822084324,True,"kalshi close, de-vigged mid"
+20261118,ICM-SHADOW,models,NCAAM,401925632:home;401929176:home;401920947:home;401919808:away;401922055:away,parlay,La Salle Explorers + Colorado State Rams + Eastern Michigan Eagles + UNC Wilmington Seahawks + Furman Paladins,0.4366370808678501,0.349302268326375,0.0,0.0,-0.0,-0.08733481254147507,True,"kalshi close, de-vigged mid"
+20261119,ICM-PARLAY,models,CFB/NCAAM/NCAAW,401925941:home;401902280:home;401916008:home;401858303:home,parlay,Washington Huskies + Butler Bulldogs + Virginia Cavaliers + Duke Blue Devils,0.6367870008151815,0.58868712175,0.01,0.0,-0.01,-0.04809987906518143,True,"kalshi close, de-vigged mid"
+20261120,ICM-PARLAY,models,CFB/NCAAM,401858529:away;401920357:away;401871079:home;401858304:home,parlay,Oregon Ducks + Harvard Crimson + Jacksonville State Gamecocks + Florida State Seminoles,0.5251388995553329,0.4917043239750001,0.01,0.0,-0.01,-0.033434575580332804,True,"kalshi close, de-vigged mid"
+20261120,ICM-SHADOW,models,CFB/NBA,401858527:away;401860919:home;401858535:away;401909306:away;401864541:home,parlay,Iowa Hawkeyes + Oregon State Beavers + Indiana Hoosiers + Orlando Magic + Nevada Wolf Pack,0.2112564457177568,0.19440805446562498,0.0,0.0,-0.0,-0.016848391252131834,True,"kalshi close, de-vigged mid"
+20261120,ICM-SHADOW,models,CFB/NCAAW,401858529:away;401918467:home;401858527:away;401858535:away,parlay,Oregon Ducks + USC Trojans + Iowa Hawkeyes + Indiana Hoosiers,0.4615820503237164,0.43943123437500003,0.0,0.0,-0.0,-0.022150815948716374,True,"kalshi close, de-vigged mid"
+20261121,ICM-PARLAY,models,CFB/NCAAM/NFL,401858310:away;401925897:away;401911023:home;401873071:home,parlay,Wake Forest Demon Deacons + UNC Wilmington Seahawks + Massachusetts Minutemen + Chicago Bears,0.6466868437515852,0.5848313656249999,0.01,1.0,0.00546,-0.06185547812658532,True,"kalshi close, de-vigged mid"
+20261121,ICM-SHADOW,models,CFB/NCAAM,401858304:home;401858527:away;401858535:away;401856865:away;401926217:home,parlay,Florida State Seminoles + Iowa Hawkeyes + Indiana Hoosiers + Arizona Wildcats + Tennessee Tech Golden Eagles,0.2523193467983308,0.251600983396875,0.0,0.0,-0.0,-0.0007183634014558127,True,"kalshi close, de-vigged mid"
+20261121,ICM-SHADOW,models,CFB/NCAAM/NCAAW/NFL,401915910:away;401873071:home;401858306:home;401919849:away,parlay,Duke Blue Devils + Chicago Bears + Louisville Cardinals + Northeastern Huskies,0.5387006229602485,0.5057989106624999,0.0,0.0,-0.0,-0.03290171229774852,True,"kalshi close, de-vigged mid"
+20261121,ICM-SHADOW,models,CFB/NCAAM/NFL,401917537:home;401858304:home;401920975:home;401873073:home;401911394:home,parlay,Pacific Tigers + Florida State Seminoles + Chattanooga Mocs + Dallas Cowboys + VMI Keydets,0.2997175305304443,0.2823011500584376,0.0,0.0,-0.0,-0.01741638047200672,True,"kalshi close, de-vigged mid"
+20261122,ICM-PARLAY,models,NCAAM/NFL,401902281:away;401922252:home;401873072:home;401929023:home,parlay,Nebraska Cornhuskers + South Alabama Jaguars + Detroit Lions + Canisius Golden Griffins,0.2716037555087181,0.245369140625,0.01,0.0,-0.01,-0.026234614883718116,True,"kalshi close, de-vigged mid"
+20261123,ICM-PARLAY,models,CFB/NCAAM/NCAAW,401921427:home;401923673:away;401866471:home;401918076:away,parlay,Iowa Hawkeyes + Oklahoma Sooners + Western Michigan Broncos + Ole Miss Rebels,0.4048849261983901,0.3291837721875,0.01,0.0,-0.01,-0.07570115401089011,True,"kalshi close, de-vigged mid"
+20261124,ICM-SHADOW,models,NCAAM,401920309:home;401915943:home;401921707:away;401928791:away,parlay,Georgia Tech Yellow Jackets + St. John's Red Storm + Wyoming Cowboys + Ohio Bobcats,0.3540782822572792,0.36757790046250005,0.0,0.0,-0.0,0.013499618205220831,True,"kalshi close, de-vigged mid"
+20261125,ICM-PARLAY,models,CFB/NCAAM,401929005:home;401920858:home;401920076:home;401856879:home,parlay,Hawai'i Rainbow Warriors + Marshall Thundering Herd + George Mason Patriots + Texas Tech Red Raiders,0.6914285714285717,0.6606299768750001,0.01,1.0,0.00446,-0.03079859455357159,True,"kalshi close, de-vigged mid"
+20261125,ICM-SHADOW,models,NCAAM,401920076:home;401920539:away;401920138:home;401920847:home,parlay,George Mason Patriots + Alabama Crimson Tide + Pepperdine Waves + UNC Wilmington Seahawks,0.4943234902749072,0.471876361,0.0,1.0,0.0,-0.022447129274907163,True,"kalshi close, de-vigged mid"
+20261126,ICM-PARLAY,models,CFB/NCAAM/NFL,401920539:away;401856879:home;401920531:away;401873080:home,parlay,Alabama Crimson Tide + Texas Tech Red Raiders + Texas Tech Red Raiders + Dallas Cowboys,0.5460267197213617,0.49705297624239997,0.01,0.0,-0.01,-0.04897374347896177,True,"kalshi close, de-vigged mid"
+20261126,ICM-SHADOW,models,CFB/NBA/NCAAM,401858544:home;401918972:home;401909328:away;401921674:home;401920529:home,parlay,Wisconsin Badgers + LSU Tigers + Philadelphia 76ers + Arizona State Sun Devils + Iowa State Cyclones,0.139901990823386,0.14607017351749998,0.0,0.0,-0.0,0.006168182694113983,True,"kalshi close, de-vigged mid"
+20261126,ICM-SHADOW,models,CFB/NCAAM,401920539:away;401918972:home;401858544:home;401927366:home,parlay,Alabama Crimson Tide + LSU Tigers + Wisconsin Badgers + Boise State Broncos,0.3789545290176393,0.341224304204,0.0,1.0,0.0,-0.0377302248136393,True,"kalshi close, de-vigged mid"
+20261127,ICM-PARLAY,models,CFB/NCAAM,401871063:away;401909789:home;401856765:away;401871082:home,parlay,Liberty Flames + Kansas Jayhawks + Tennessee Volunteers + Florida International Panthers,0.5605605605605605,0.526991326875,0.01,1.0,0.00784,-0.03356923368556042,True,"kalshi close, de-vigged mid"
+20261127,ICM-SHADOW,models,CFB/NCAAM,401926756:home;401871063:away;401856756:away;401858315:away,parlay,UC Santa Barbara Gauchos + Liberty Flames + Texas Longhorns + Pittsburgh Panthers,0.5367605367605367,0.48504745393749993,0.0,0.0,-0.0,-0.05171308282303677,True,"kalshi close, de-vigged mid"
+20261128,ICM-PARLAY,models,CFB/NCAAM/NFL,401917549:home;401871063:away;401873090:home;401858312:home,parlay,San Diego Toreros + Liberty Flames + Jacksonville Jaguars + Wake Forest Demon Deacons,0.6553398058252429,0.6059625468750001,0.01,1.0,0.00526,-0.04937725895024281,True,"kalshi close, de-vigged mid"
+20261128,ICM-SHADOW,models,CFB/NBA/NFL,401873087:home;401856765:away;401873084:home;401856873:home;401910047:home,parlay,Cincinnati Bengals + Tennessee Volunteers + Minnesota Vikings + Arizona Wildcats + Charlotte Hornets,0.2882941793881675,0.262594314084375,0.0,0.0,-0.0,-0.02569986530379248,True,"kalshi close, de-vigged mid"
+20261128,ICM-SHADOW,models,NBA/NCAAM,401925783:home;401921186:home;401910049:away;401920160:home,parlay,Duquesne Dukes + Pennsylvania Quakers + Oklahoma City Thunder + Cal State Fullerton Titans,0.6494086675574878,0.6015742387199999,0.0,0.0,-0.0,-0.0478344288374879,True,"kalshi close, de-vigged mid"
+20261128,ICM-SHADOW,models,CFB/NBA/NCAAM/NFL,401873087:home;401856765:away;401873084:home;401920954:home;401910046:away,parlay,Cincinnati Bengals + Tennessee Volunteers + Minnesota Vikings + Southern Illinois Salukis + Orlando Magic,0.261210336105708,0.241045806421875,0.0,0.0,-0.0,-0.020164529683832977,True,"kalshi close, de-vigged mid"
+20261202,ICM-PARLAY,models,NCAAM,401917985:home;401906795:home;401911460:home;401920710:home,parlay,Lamar Cardinals + Mississippi State Bulldogs + Nevada Wolf Pack + Lipscomb Bisons,0.564046381967871,0.5588320505625,0.01,0.0,-0.01,-0.0052143314053710865,True,"kalshi close, de-vigged mid"
+20261203,ICM-PARLAY,models,NCAAM/NCAAW,401918006:away;401928391:home;401916009:home;401913416:home,parlay,TCU Horned Frogs + Howard Bison + Mississippi State Bulldogs + Portland State Vikings,0.3901107276585077,0.37270434521250007,0.01,1.0,0.01563,-0.017406382446007618,True,"kalshi close, de-vigged mid"
+20261203,ICM-SHADOW,models,CFB/NCAAW,401918006:away;401869542:home;401921392:away;401916009:home,parlay,TCU Horned Frogs + Boise State Broncos + Oklahoma Sooners + Mississippi State Bulldogs,0.5285731900484677,0.5435994776624999,0.0,0.0,-0.0,0.015026287614032241,True,"kalshi close, de-vigged mid"
+20261204,ICM-PARLAY,models,CFB/NCAAM,401924706:away;401909801:home;401869536:away;401924812:home,parlay,Columbia Lions + Seton Hall Pirates + Toledo Rockets + Siena Saints,0.3076168479945237,0.27138487849200005,0.01,1.0,0.02251,-0.036231969502523664,True,"kalshi close, de-vigged mid"
+20261204,ICM-SHADOW,models,NCAAM/NCAAW,401907170:home;401911944:away;401909538:away;401924812:home,parlay,West Virginia Mountaineers + Georgia State Panthers + Providence Friars + Siena Saints,0.2576502287819746,0.2707838758125,0.0,0.0,-0.0,0.013133647030525442,True,"kalshi close, de-vigged mid"
+20261205,ICM-PARLAY,models,NCAAM,401909700:home;401917560:home;401911820:home;401924914:home,parlay,Florida State Seminoles + Wyoming Cowboys + Western Carolina Catamounts + San Diego State Aztecs,0.4424869662964901,0.4111920576300001,0.01,1.0,0.0126,-0.031294908666489984,True,"kalshi close, de-vigged mid"
+20261205,ICM-SHADOW,models,NCAAM/NCAAW,401923403:home;401917381:home;401909508:home;401919852:home;401916157:away,parlay,Boston University Terriers + Cal State Fullerton Titans + DePaul Blue Demons + Stonehill Skyhawks + BYU Cougars,0.2630257581736975,0.24248106844762501,0.0,0.0,-0.0,-0.020544689726072485,True,"kalshi close, de-vigged mid"
+20261205,ICM-SHADOW,models,CFB/NCAAM/NCAAW/NFL,401911743:home;401869534:home;401873097:away;401917383:home,parlay,UConn Huskies + Indiana Hoosiers + Cincinnati Bengals + UC Riverside Highlanders,0.4508187834340831,0.4074525912187499,0.0,0.0,-0.0,-0.04336619221533322,True,"kalshi close, de-vigged mid"
+20261205,ICM-SHADOW,models,NCAAM/NCAAW/NFL,401873098:away;401909508:home;401916157:away;401873099:away;401909791:away,parlay,Detroit Lions + DePaul Blue Demons + BYU Cougars + Green Bay Packers + Kansas Jayhawks,0.2312218691109211,0.20056526515462503,0.0,0.0,-0.0,-0.030656603956296075,True,"kalshi close, de-vigged mid"
+20261206,ICM-PARLAY,models,NCAAM/NCAAW,401912217:home;401918258:home;401921852:away;401920311:away,parlay,UCF Knights + Duke Blue Devils + Minnesota Golden Gophers + Murray State Racers,0.5978656318214893,0.62024432925,0.01,0.0,-0.01,0.02237869742851062,True,"kalshi close, de-vigged mid"
+20261209,ICM-PARLAY,models,NBA/NCAAM,401937080:away;401911475:home;401922034:home;401921887:away,parlay,San Antonio Spurs + San José State Spartans + Montana Grizzlies + Michigan Wolverines,0.2833609731820573,0.29361698437500006,0.01,0.0,-0.01,0.010256011192942782,True,"kalshi close, de-vigged mid"
+20261211,ICM-PARLAY,models,NCAAM,401925883:home;401911710:away;401927391:home;401925928:home,parlay,San Diego State Aztecs + Tennessee State Tigers + UC Irvine Anteaters + Northern Kentucky Norse,0.5693986805709426,0.52708775865,0.01,1.0,0.00756,-0.042310921920942546,True,"kalshi close, de-vigged mid"
+20261212,ICM-PARLAY,models,NCAAM/NFL,401921889:home;401918061:home;401873111:away;401911476:home,parlay,Michigan Wolverines + California Golden Bears + Chicago Bears + San José State Spartans,0.7797894865330536,0.723316584375,0.01,1.0,0.00282,-0.05647290215805356,True,"kalshi close, de-vigged mid"
+20261212,ICM-SHADOW,models,NCAAM,401911462:home;401921178:home;401916293:home;401909766:home;401921162:home,parlay,Nevada Wolf Pack + Loyola Chicago Ramblers + Indiana Hoosiers + Colorado Buffaloes + Furman Paladins,0.5530161371643615,0.5182623790025626,0.0,0.0,-0.0,-0.03475375816179893,True,"kalshi close, de-vigged mid"
+20261213,ICM-PARLAY,models,NBA/NCAAM,401927376:home;401917972:home;401921890:away;401910098:away,parlay,Illinois State Redbirds + Utah Utes + UCLA Bruins + Boston Celtics,0.4979876929000916,0.45745448763225,0.01,1.0,0.01008,-0.0405332052678416,True,"kalshi close, de-vigged mid"
+20261215,ICM-PARLAY,models,NCAAM,401909767:home;401917574:home;401921195:home;401911192:home,parlay,Colorado Buffaloes + Seattle U Redhawks + Charlotte 49ers + Dayton Flyers,0.7074027731023051,0.6778073293750001,0.01,1.0,0.00414,-0.02959544372730505,True,"kalshi close, de-vigged mid"
+20261216,ICM-SHADOW,models,NCAAM,401920437:home;401919834:home;401906873:home;401920713:home,parlay,Boise State Broncos + Northwestern Wildcats + Texas Longhorns + Western Kentucky Hilltoppers,0.754129404981289,0.7168931624250001,0.0,1.0,0.0,-0.03723624255628888,True,"kalshi close, de-vigged mid"
+20261216,ICM-SHADOW,models,NCAAM,401925834:home;401920981:home;401917576:home;401920242:home;401922236:home,parlay,North Texas Mean Green + Chattanooga Mocs + Utah Utes + Temple Owls + Queens University Royals,0.4889135053897182,0.42364107527568745,0.0,1.0,0.0,-0.06527243011403072,True,"kalshi close, de-vigged mid"
+20261216,ICM-PARLAY,models,NCAAM,401922243:home;401921758:home;401920437:home;401919834:home,parlay,Wright State Raiders + UCF Knights + Boise State Broncos + Northwestern Wildcats,0.791071699762569,0.755920501875,0.01,0.0,-0.01,-0.03515119788756893,True,"kalshi close, de-vigged mid"
+20261216,ICM-SHADOW,models,NCAAM/NCAAW,401906873:home;401920713:home;401925834:home;401917756:home;401920981:home,parlay,Texas Longhorns + Western Kentucky Hilltoppers + North Texas Mean Green + Oregon Ducks + Chattanooga Mocs,0.647780958163472,0.600670935651375,0.0,1.0,0.0,-0.04711002251209706,True,"kalshi close, de-vigged mid"
+20261112,GW,models,NCAAW,401909684,moneyline,Brown Bears,0.608,0.54,1.0,0.0,-1.0,-0.06799999999999995,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,NCAAM,401925631,moneyline,Coppin State Eagles (neutral),0.164,0.115,1.0,0.0,-1.0,-0.049,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,NCAAW,401913678,moneyline,Richmond Spiders,0.793,0.8291,1.0,1.0,0.26103404791929385,0.03609999999999991,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,NBA,401909977,moneyline,Detroit Pistons,0.788,0.795,1.0,1.0,0.2690355329949239,0.007000000000000006,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,NBA,401909976,moneyline,Philadelphia 76ers,0.753,0.715,1.0,1.0,0.32802124833997337,-0.038000000000000034,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,NCAAM,401920135,moneyline,Cal State Bakersfield Roadrunners,0.789,0.795,1.0,1.0,0.2674271229404308,0.006000000000000005,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,NCAAM,401924857,moneyline,Quinnipiac Bobcats,0.513,0.515,1.0,0.0,-1.0,0.0020000000000000018,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,NCAAW,401918796,moneyline,Butler Bulldogs,0.77,0.7513,1.0,1.0,0.2987012987012987,-0.01870000000000005,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,NHL,401892697,moneyline,Minnesota Wild,0.609,,1.0,1.0,0.6420361247947455,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,NHL,401892696,moneyline,Boston Bruins,0.536,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,NHL,401892700,moneyline,New Jersey Devils,0.545,,1.0,1.0,0.8348623853211008,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,CFB,401862824,moneyline,Memphis Tigers,0.612,0.665,1.0,1.0,0.6339869281045751,0.05300000000000005,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,NBA,401909978,moneyline,Minnesota Timberwolves,0.661,0.655,1.0,1.0,0.51285930408472,-0.006000000000000005,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,NFL,401873052,moneyline,New York Giants,0.553,0.5505,1.0,0.0,-1.0,-0.0025000000000000577,True,entry = market prob at entry (no vig); pnl at fair odds
+20261112,GW,models,CFB,401869969,moneyline,Louisiana Ragin' Cajuns,0.773,0.775,1.0,1.0,0.2936610608020698,0.0020000000000000018,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,NCAAW,401914491,moneyline,Cornell Big Red,0.766,0.7512,1.0,1.0,0.3054830287206267,-0.014800000000000035,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,NCAAW,401918783,moneyline,Drake Bulldogs,0.801,0.7626,1.0,0.0,-1.0,-0.0384000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,CFB,401858293,moneyline,Pittsburgh Panthers,0.604,0.585,1.0,0.0,-1.0,-0.019000000000000017,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,NBA,401909296,moneyline,New York Knicks,0.736,0.7323,1.0,0.0,-1.0,-0.0037000000000000366,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,NCAAM,401921191,moneyline,Iona Gaels,0.272,0.275,1.0,0.0,-1.0,0.0030000000000000027,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,NCAAW,401919700,moneyline,Indiana State Sycamores,0.689,0.68,1.0,1.0,0.45137880986937606,-0.008999999999999897,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,NBA,401909298,moneyline,Miami Heat,0.553,0.565,1.0,1.0,0.8083182640144664,0.0119999999999999,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,NBA,401909300,moneyline,New Orleans Pelicans,0.441,0.397,1.0,0.0,-1.0,-0.043999999999999984,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,NCAAM,401929199,moneyline,Texas State Bobcats,0.829,0.845,1.0,1.0,0.20627261761158033,0.016000000000000014,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,NCAAM,401916297,moneyline,Virginia Cavaliers,0.68,0.6950000000000001,1.0,1.0,0.47058823529411753,0.015000000000000013,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,CFB,401858526,moneyline,UCLA Bruins,0.775,0.795,1.0,1.0,0.29032258064516125,0.020000000000000018,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,NHL,401892706,moneyline,New York Rangers,0.669,,1.0,1.0,0.4947683109118086,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,NBA,401909303,moneyline,Portland Trail Blazers,0.807,0.795,1.0,1.0,0.2391573729863692,-0.01200000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,NHL,401892707,moneyline,Vegas Golden Knights,0.589,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261113,GW,models,CFB,401856860,moneyline,Houston Cougars,0.748,0.735,1.0,0.0,-1.0,-0.013000000000000012,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,CFB,401856887,moneyline,Oklahoma Sooners,0.559,0.535,1.0,1.0,0.7889087656529514,-0.02400000000000002,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,NCAAM,401926063,moneyline,Nebraska Cornhuskers (neutral),0.81,0.815,1.0,1.0,0.23456790123456783,0.004999999999999893,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,NFL,401873058,moneyline,Kansas City Chiefs,0.621,0.635,1.0,1.0,0.6103059581320451,0.014000000000000012,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,NCAAM,401920065,moneyline,Princeton Tigers,0.249,0.245,1.0,0.0,-1.0,-0.0040000000000000036,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,NCAAW,401918697,moneyline,East Tennessee State Buccaneers,0.505,0.4745,1.0,1.0,0.9801980198019802,-0.030500000000000027,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,NBA,401909986,moneyline,Los Angeles Lakers,0.588,0.615,1.0,1.0,0.7006802721088436,0.027000000000000024,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,NFL,401873061,moneyline,Los Angeles Rams,0.8,0.815,1.0,1.0,0.25,0.014999999999999902,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,NBA,401909987,moneyline,LA Clippers,0.498,0.515,1.0,1.0,1.0080321285140563,0.017000000000000015,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,NBA,401909991,moneyline,Houston Rockets,0.754,0.755,1.0,1.0,0.32625994694960214,0.0010000000000000009,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,NHL,401892721,moneyline,Philadelphia Flyers,0.426,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,NHL,401892723,moneyline,Anaheim Ducks,0.579,,1.0,1.0,0.7271157167530227,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,NHL,401892722,moneyline,Dallas Stars,0.558,,1.0,1.0,0.7921146953405016,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261115,GW,models,NFL,401873064,moneyline,Cincinnati Bengals,0.633,0.6683,1.0,1.0,0.5797788309636651,0.0353,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NCAAM,401921087,moneyline,Iona Gaels,0.573,0.565,1.0,0.0,-1.0,-0.008000000000000007,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NCAAW,401913757,moneyline,Holy Cross Crusaders,0.465,0.4495,1.0,0.0,-1.0,-0.015500000000000014,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NCAAW,401915766,moneyline,Duquesne Dukes,0.603,0.599,1.0,1.0,0.6583747927031509,-0.0040000000000000036,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NBA,401909995,moneyline,Cleveland Cavaliers,0.754,0.735,1.0,1.0,0.32625994694960214,-0.019000000000000017,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NCAAM,401928841,moneyline,Eastern Kentucky Colonels,0.171,0.18320000000000003,1.0,1.0,4.847953216374268,0.012200000000000016,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NBA,401909998,moneyline,Houston Rockets,0.569,0.5202,1.0,0.0,-1.0,-0.048799999999999955,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NBA,401909997,moneyline,Philadelphia 76ers,0.666,0.665,1.0,1.0,0.5015015015015014,-0.0010000000000000009,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NCAAM,401927364,moneyline,Drake Bulldogs,0.802,0.795,1.0,0.0,-1.0,-0.007000000000000006,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NCAAW,401928008,moneyline,Middle Tennessee Blue Raiders,0.801,0.8241,1.0,1.0,0.24843945068664164,0.02310000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NHL,401892726,moneyline,Montreal Canadiens,0.508,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NBA,401910000,moneyline,Golden State Warriors,0.598,0.605,1.0,0.0,-1.0,0.007000000000000006,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NCAAM,401917964,moneyline,Abilene Christian Wildcats,0.314,0.31499999999999995,1.0,0.0,-1.0,0.0009999999999999454,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NCAAW,401918818,moneyline,New Mexico State Aggies,0.45,0.4478,1.0,1.0,1.2222222222222223,-0.0022000000000000353,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NFL,401873065,moneyline,Los Angeles Chargers,0.331,0.3317,1.0,1.0,2.021148036253776,0.0006999999999999784,True,entry = market prob at entry (no vig); pnl at fair odds
+20261116,GW,models,NHL,401892727,moneyline,Utah Mammoth,0.747,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,NCAAW,401929101,moneyline,Purdue Fort Wayne Mastodons,0.205,0.20299999999999996,1.0,0.0,-1.0,-0.0020000000000000295,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,CFB,401866465,moneyline,Eastern Michigan Eagles,0.152,0.11499999999999999,1.0,0.0,-1.0,-0.037000000000000005,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,CFB,401866464,moneyline,Ohio Bobcats,0.796,0.785,1.0,1.0,0.25628140703517577,-0.01100000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,CFB,401866466,moneyline,Miami (OH) RedHawks,0.756,0.755,1.0,1.0,0.3227513227513228,-0.0010000000000000009,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,NCAAM,401911019,moneyline,Dayton Flyers,0.848,0.885,1.0,1.0,0.179245283018868,0.03700000000000003,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,NCAAW,401918726,moneyline,Drake Bulldogs,0.688,0.7,1.0,0.0,-1.0,0.01200000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,NHL,401892732,moneyline,Philadelphia Flyers,0.463,,1.0,1.0,1.159827213822894,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,NCAAM,401926781,moneyline,Louisiana Tech Bulldogs,0.555,0.545,1.0,1.0,0.8018018018018016,-0.010000000000000009,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,NHL,401892729,moneyline,Washington Capitals,0.401,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,NBA,401910004,moneyline,San Antonio Spurs,0.78,0.785,1.0,0.0,-1.0,0.0050000000000000044,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,NBA,401910003,moneyline,Portland Trail Blazers,0.452,0.385,1.0,0.0,-1.0,-0.067,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,NCAAW,401913876,moneyline,Wichita State Shockers,0.312,0.3166,1.0,1.0,2.2051282051282053,0.004599999999999993,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,NCAAM,401917533,moneyline,Seattle U Redhawks,0.774,0.765,1.0,1.0,0.29198966408268734,-0.009000000000000008,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,NHL,401892737,moneyline,Vegas Golden Knights,0.55,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261117,GW,models,NBA,401910006,moneyline,LA Clippers,0.681,0.675,1.0,0.0,-1.0,-0.006000000000000005,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NCAAW,401912981,moneyline,Georgia Lady Bulldogs,0.59,0.635,1.0,0.0,-1.0,0.04500000000000004,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NCAAM,401922292,moneyline,UNC Asheville Bulldogs,0.437,0.415,1.0,0.0,-1.0,-0.02200000000000002,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,CFB,401866467,moneyline,Akron Zips,0.401,0.405,1.0,1.0,1.4937655860349124,0.0040000000000000036,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NBA,401910008,moneyline,Houston Rockets,0.729,0.745,1.0,1.0,0.37174211248285327,0.016000000000000014,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NCAAM,401925782,moneyline,Howard Bison,0.326,0.3317,1.0,0.0,-1.0,0.005699999999999983,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NCAAW,401919334,moneyline,Pennsylvania Quakers,0.295,0.275,1.0,1.0,2.3898305084745766,-0.019999999999999962,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,CFB,401866469,moneyline,Buffalo Bulls,0.559,0.5707,1.0,1.0,0.7889087656529514,0.011699999999999933,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NBA,401910012,moneyline,Washington Wizards,0.31,0.385,1.0,1.0,2.2258064516129035,0.07500000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NHL,401892739,moneyline,Boston Bruins,0.5,,1.0,1.0,1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NHL,401892740,moneyline,New Jersey Devils,0.598,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NBA,401910016,moneyline,Dallas Mavericks,0.636,0.635,1.0,1.0,0.5723270440251571,-0.0010000000000000009,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NCAAW,401920026,moneyline,Air Force Falcons,0.586,0.5758,1.0,0.0,-1.0,-0.010199999999999987,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NCAAM,401917535,moneyline,San Diego Toreros,0.718,0.715,1.0,1.0,0.392757660167131,-0.0030000000000000027,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NBA,401910018,moneyline,Phoenix Suns,0.703,0.7150000000000001,1.0,1.0,0.42247510668563315,0.012000000000000122,True,entry = market prob at entry (no vig); pnl at fair odds
+20261118,GW,models,NHL,401892741,moneyline,Utah Mammoth,0.508,,1.0,1.0,0.9685039370078741,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NCAAW,401912508,moneyline,Liberty Flames,0.694,0.6766,1.0,0.0,-1.0,-0.01739999999999997,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NCAAW,401913709,moneyline,Purdue Boilermakers,0.23,0.2228,1.0,0.0,-1.0,-0.007200000000000012,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NCAAW,401906092,moneyline,North Carolina Tar Heels (neutral),0.712,0.6985,1.0,1.0,0.404494382022472,-0.013499999999999956,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NCAAM,401923304,moneyline,Quinnipiac Bobcats,0.824,0.7772,1.0,0.0,-1.0,-0.04679999999999995,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NHL,401892742,moneyline,Toronto Maple Leafs,0.508,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,CFB,401862830,moneyline,Temple Owls,0.564,0.5539,1.0,0.0,-1.0,-0.010099999999999998,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NHL,401892744,moneyline,Edmonton Oilers,0.436,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NBA,401910019,moneyline,Memphis Grizzlies,0.682,0.665,1.0,1.0,0.46627565982404673,-0.017000000000000015,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NBA,401910021,moneyline,New York Knicks,0.507,0.515,1.0,1.0,0.9723865877712032,0.008000000000000007,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NBA,401910020,moneyline,Portland Trail Blazers,0.789,0.775,1.0,1.0,0.2674271229404308,-0.014000000000000012,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NHL,401892748,moneyline,Columbus Blue Jackets,0.594,,1.0,1.0,0.6835016835016836,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NHL,401892750,moneyline,Calgary Flames,0.331,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NFL,401873066,moneyline,Houston Texans,0.846,0.845,1.0,1.0,0.18203309692671388,-0.0010000000000000009,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NCAAM,401920520,moneyline,UNLV Rebels (neutral),0.431,0.415,1.0,0.0,-1.0,-0.016000000000000014,True,entry = market prob at entry (no vig); pnl at fair odds
+20261119,GW,models,NCAAM,401928354,moneyline,Pepperdine Waves,0.447,0.455,1.0,0.0,-1.0,0.008000000000000007,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,NCAAW,401918809,moneyline,North Dakota Fighting Hawks,0.296,0.2965,1.0,0.0,-1.0,0.0005000000000000004,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,NCAAM,401920380,moneyline,Virginia Tech Hokies (neutral),0.841,0.855,1.0,1.0,0.18906064209274676,0.014000000000000012,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,NCAAM,401921419,moneyline,Utah Utes (neutral),0.51,0.505,1.0,0.0,-1.0,-0.0050000000000000044,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,NCAAW,401925787,moneyline,Lehigh Mountain Hawks,0.697,0.665,1.0,1.0,0.4347202295552368,-0.03199999999999992,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,CFB,401856869,moneyline,UCF Knights,0.495,0.4596,1.0,1.0,1.0202020202020203,-0.03539999999999999,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,NCAAM,401927396,moneyline,Richmond Spiders,0.498,0.4899,1.0,0.0,-1.0,-0.008099999999999996,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,NCAAW,401929027,moneyline,Western Michigan Broncos,0.66,0.6734,1.0,0.0,-1.0,0.013399999999999967,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,CFB,401858303,moneyline,Duke Blue Devils,0.817,0.805,1.0,0.0,-1.0,-0.0119999999999999,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,NBA,401909306,moneyline,Orlando Magic,0.678,0.6950000000000001,1.0,1.0,0.47492625368731556,0.017000000000000015,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,NBA,401909308,moneyline,Detroit Pistons,0.701,0.705,1.0,0.0,-1.0,0.0040000000000000036,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,NCAAW,401919664,moneyline,Dayton Flyers,0.269,0.27690000000000003,1.0,1.0,2.717472118959108,0.007900000000000018,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,NBA,401909309,moneyline,Washington Wizards,0.442,0.45499999999999996,1.0,1.0,1.262443438914027,0.012999999999999956,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,NCAAM,401916125,moneyline,East Carolina Pirates (neutral),0.391,0.3889,1.0,0.0,-1.0,-0.0020999999999999908,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,CFB,401864542,moneyline,New Mexico Lobos,0.751,0.775,1.0,1.0,0.3315579227696406,0.02400000000000002,True,entry = market prob at entry (no vig); pnl at fair odds
+20261120,GW,models,NBA,401909311,moneyline,Phoenix Suns,0.622,0.635,1.0,1.0,0.607717041800643,0.013000000000000012,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NHL,401892768,moneyline,New York Rangers,0.404,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NCAAW,401918784,moneyline,Air Force Falcons,0.618,0.6566000000000001,1.0,0.0,-1.0,0.03860000000000008,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NCAAW,401913815,moneyline,UMass Lowell River Hawks,0.278,0.3015,1.0,1.0,2.597122302158273,0.023499999999999965,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NFL,401873076,moneyline,Pittsburgh Steelers,0.64,0.645,1.0,0.0,-1.0,0.0050000000000000044,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NFL,401873073,moneyline,Dallas Cowboys,0.765,0.765,1.0,1.0,0.30718954248366015,0.0,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NCAAW,401927958,moneyline,Morehead State Eagles,0.586,0.5349999999999999,1.0,0.0,-1.0,-0.051000000000000045,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NBA,401910029,moneyline,Atlanta Hawks,0.456,0.445,1.0,1.0,1.1929824561403506,-0.01100000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NFL,401873074,moneyline,Los Angeles Chargers,0.606,0.605,1.0,0.0,-1.0,-0.0010000000000000009,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NCAAM,401921176,moneyline,IU Indianapolis Jaguars,0.823,0.835,1.0,1.0,0.21506682867557725,0.01200000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NCAAM,401917540,moneyline,Loyola Marymount Lions (neutral),0.431,0.4505,1.0,1.0,1.320185614849188,0.019500000000000017,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NCAAM,401925013,moneyline,Rice Owls,0.454,0.43500000000000005,1.0,1.0,1.2026431718061672,-0.01899999999999996,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NHL,401892769,moneyline,Tampa Bay Lightning,0.661,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NBA,401910033,moneyline,Dallas Mavericks,0.501,0.5594,1.0,1.0,0.996007984031936,0.05840000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NHL,401892772,moneyline,Vancouver Canucks,0.492,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261122,GW,models,NBA,401910035,moneyline,Boston Celtics,0.753,0.755,1.0,0.0,-1.0,0.0020000000000000018,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NCAAM,401921701,moneyline,Florida Gulf Coast Eagles (neutral),0.292,0.285,1.0,0.0,-1.0,-0.007000000000000006,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NBA,401910037,moneyline,Philadelphia 76ers,0.592,0.495,1.0,0.0,-1.0,-0.09699999999999998,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NCAAM,401917919,moneyline,North Florida Ospreys,0.203,0.235,1.0,0.0,-1.0,0.03199999999999997,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NCAAM,401921029,moneyline,Georgia Southern Eagles,0.417,0.395,1.0,1.0,1.3980815347721824,-0.021999999999999964,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NCAAW,401915966,moneyline,Saint Mary's Gaels (neutral),0.191,0.1724,1.0,0.0,-1.0,-0.018600000000000005,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NCAAW,401916072,moneyline,Lipscomb Bisons,0.548,0.5758,1.0,0.0,-1.0,0.027799999999999936,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NCAAW,401913020,moneyline,Xavier Musketeers,0.5,0.5025,1.0,0.0,-1.0,0.0024999999999999467,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NHL,401892773,moneyline,New Jersey Devils,0.623,,1.0,1.0,0.6051364365971108,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NBA,401910040,moneyline,Minnesota Timberwolves,0.831,0.815,1.0,1.0,0.2033694344163659,-0.016000000000000014,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NBA,401910039,moneyline,Toronto Raptors,0.797,0.785,1.0,0.0,-1.0,-0.01200000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NHL,401892775,moneyline,Calgary Flames,0.323,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NFL,401873078,moneyline,Cincinnati Bengals,0.724,0.7277,1.0,0.0,-1.0,0.0037000000000000366,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NHL,401892778,moneyline,Anaheim Ducks,0.49,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NBA,401910045,moneyline,San Antonio Spurs,0.8,0.7150000000000001,1.0,1.0,0.25,-0.08499999999999996,True,entry = market prob at entry (no vig); pnl at fair odds
+20261123,GW,models,NHL,401892779,moneyline,San Jose Sharks,0.355,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NCAAW,401918688,moneyline,Cleveland State Vikings,0.395,0.41,1.0,1.0,1.531645569620253,0.014999999999999958,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,CFB,401866470,moneyline,Eastern Michigan Eagles,0.666,0.695,1.0,1.0,0.5015015015015014,0.028999999999999915,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,CFB,401866471,moneyline,Western Michigan Broncos,0.698,0.645,1.0,0.0,-1.0,-0.052999999999999936,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NBA,401909314,moneyline,Detroit Pistons,0.544,0.43069999999999997,1.0,1.0,0.838235294117647,-0.11330000000000007,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NCAAM,401920742,moneyline,Coastal Carolina Chanticleers,0.555,0.5274,1.0,0.0,-1.0,-0.02760000000000007,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NCAAW,401913039,moneyline,Providence Friars,0.787,0.8693,1.0,1.0,0.27064803049555275,0.08229999999999993,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NCAAW,401918706,moneyline,Stephen F. Austin Ladyjacks,0.585,0.46730000000000005,1.0,0.0,-1.0,-0.11769999999999992,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NBA,401909315,moneyline,Washington Wizards,0.218,0.215,1.0,0.0,-1.0,-0.0030000000000000027,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NCAAM,401921184,moneyline,Pennsylvania Quakers,0.704,0.695,1.0,1.0,0.42045454545454564,-0.009000000000000008,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NCAAM,401929359,moneyline,Oral Roberts Golden Eagles,0.329,0.34850000000000003,1.0,1.0,2.03951367781155,0.019500000000000017,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NCAAW,401911759,moneyline,DePaul Blue Demons,0.818,0.815,1.0,1.0,0.22249388753056243,-0.0030000000000000027,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NHL,401892780,moneyline,Edmonton Oilers,0.489,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NCAAM,401928796,moneyline,Sam Houston Bearkats,0.363,0.31499999999999995,1.0,0.0,-1.0,-0.04800000000000004,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NBA,401909316,moneyline,Denver Nuggets,0.737,0.695,1.0,0.0,-1.0,-0.04200000000000004,True,entry = market prob at entry (no vig); pnl at fair odds
+20261124,GW,models,NCAAM,401909763,moneyline,Stanford Cardinal,0.558,0.625,1.0,0.0,-1.0,0.06699999999999995,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NCAAW,401918689,moneyline,Georgia Southern Eagles (neutral),0.695,0.6935,1.0,0.0,-1.0,-0.0014999999999999458,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NCAAM,401917967,moneyline,South Dakota State Jackrabbits,0.747,0.735,1.0,0.0,-1.0,-0.01200000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NCAAW,401927998,moneyline,Kennesaw State Owls,0.819,0.7921,1.0,1.0,0.2210012210012211,-0.026899999999999924,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NCAAW,401928201,moneyline,Mercer Bears,0.732,0.7079,1.0,1.0,0.36612021857923494,-0.02410000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NBA,401909318,moneyline,Chicago Bulls,0.411,0.375,1.0,1.0,1.4330900243309004,-0.035999999999999976,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NCAAM,401909568,moneyline,UConn Huskies,0.567,0.515,1.0,0.0,-1.0,-0.051999999999999935,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NHL,401892782,moneyline,New York Rangers,0.447,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NHL,401892784,moneyline,Ottawa Senators,0.474,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NBA,401909319,moneyline,New York Knicks,0.579,0.6313,1.0,1.0,0.7271157167530227,0.05230000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NBA,401909320,moneyline,Minnesota Timberwolves,0.467,0.44499999999999995,1.0,1.0,1.141327623126338,-0.022000000000000075,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NBA,401909322,moneyline,Milwaukee Bucks,0.52,0.515,1.0,0.0,-1.0,-0.0050000000000000044,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NFL,401873079,moneyline,Green Bay Packers,0.445,0.44499999999999995,1.0,0.0,-1.0,-5.551115123125783e-17,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NHL,401892790,moneyline,Dallas Stars,0.609,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NHL,401892791,moneyline,Utah Mammoth,0.424,,1.0,1.0,1.358490566037736,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261125,GW,models,NCAAM,401920550,moneyline,UTEP Miners (neutral),0.526,0.525,1.0,1.0,0.9011406844106462,-0.0010000000000000009,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NCAAW,401916167,moneyline,Maryland Eastern Shore Hawks,0.843,0.7576,1.0,0.0,-1.0,-0.08539999999999992,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NCAAW,401918662,moneyline,Marshall Thundering Herd,0.771,0.7424,1.0,1.0,0.2970168612191959,-0.02860000000000007,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NBA,401910062,moneyline,Detroit Pistons,0.529,0.635,1.0,1.0,0.8903591682419658,0.10599999999999998,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NCAAW,401917731,moneyline,Grand Canyon Lopes,0.435,0.4596,1.0,0.0,-1.0,0.02460000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NHL,401892827,moneyline,Pittsburgh Penguins,0.516,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NBA,401910063,moneyline,Oklahoma City Thunder,0.753,0.7662,1.0,1.0,0.32802124833997337,0.01319999999999999,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NHL,401892829,moneyline,Winnipeg Jets,0.712,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NHL,401892828,moneyline,Toronto Maple Leafs,0.55,,1.0,1.0,0.8181818181818181,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NBA,401910066,moneyline,San Antonio Spurs,0.848,0.755,1.0,0.0,-1.0,-0.09299999999999997,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NCAAM,401919737,moneyline,Evansville Purple Aces,0.77,0.7574,1.0,1.0,0.2987012987012987,-0.012600000000000056,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NCAAM,401925881,moneyline,South Dakota Coyotes,0.353,0.3614,1.0,0.0,-1.0,0.008400000000000019,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NCAAM,401927383,moneyline,Murray State Racers,0.819,0.845,1.0,1.0,0.2210012210012211,0.026000000000000023,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NFL,401873094,moneyline,Carolina Panthers,0.368,0.375,1.0,1.0,1.7173913043478262,0.007000000000000006,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NHL,401892830,moneyline,Utah Mammoth,0.5,,1.0,1.0,1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261130,GW,models,NBA,401910067,moneyline,New Orleans Pelicans,0.567,0.5349999999999999,1.0,1.0,0.7636684303350971,-0.03200000000000003,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NCAAM,401922225,moneyline,North Florida Ospreys,0.539,0.5198,1.0,0.0,-1.0,-0.019199999999999995,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NCAAW,401913711,moneyline,Florida State Seminoles,0.733,0.665,1.0,1.0,0.36425648021828105,-0.06799999999999995,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NHL,401892845,moneyline,Colorado Avalanche,0.574,,1.0,1.0,0.7421602787456447,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NBA,401910086,moneyline,Miami Heat,0.791,0.7772,1.0,1.0,0.2642225031605563,-0.013800000000000034,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NBA,401910087,moneyline,Cleveland Cavaliers,0.59,0.6287,1.0,1.0,0.6949152542372883,0.03870000000000007,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NCAAM,401928626,moneyline,Missouri State Bears,0.179,0.1733,1.0,0.0,-1.0,-0.005699999999999983,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NHL,401892850,moneyline,Buffalo Sabres,0.585,,1.0,1.0,0.7094017094017095,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NHL,401892849,moneyline,Nashville Predators,0.656,,1.0,1.0,0.524390243902439,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NFL,401873096,moneyline,Kansas City Chiefs,0.522,0.48019999999999996,1.0,1.0,0.9157088122605364,-0.04180000000000006,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NCAAM,401913420,moneyline,Weber State Wildcats,0.329,0.30200000000000005,1.0,0.0,-1.0,-0.02699999999999997,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NCAAW,401914332,moneyline,Montana Lady Griz,0.799,0.7889,1.0,1.0,0.25156445556946183,-0.010099999999999998,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NCAAW,401906111,moneyline,Arkansas Razorbacks,0.754,0.78,1.0,0.0,-1.0,0.026000000000000023,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NBA,401910089,moneyline,Portland Trail Blazers,0.773,0.785,1.0,1.0,0.2936610608020698,0.01200000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NCAAM,401917376,moneyline,UC Irvine Anteaters,0.803,0.797,1.0,1.0,0.2453300124533,-0.006000000000000005,True,entry = market prob at entry (no vig); pnl at fair odds
+20261203,GW,models,NHL,401892853,moneyline,Vegas Golden Knights,0.627,,1.0,1.0,0.594896331738437,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,CFB,401869535,moneyline,Liberty Flames,0.807,0.815,1.0,0.0,-1.0,0.007999999999999896,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,NCAAM,401911708,moneyline,Tennessee State Tigers (neutral),0.711,0.755,1.0,1.0,0.40646976090014064,0.04400000000000004,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,CFB,401869546,moneyline,Louisiana Tech Bulldogs,0.396,0.385,1.0,0.0,-1.0,-0.01100000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,NBA,401909450,moneyline,Philadelphia 76ers,0.52,0.525,1.0,0.0,-1.0,0.0050000000000000044,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,NCAAM,401924765,moneyline,Fairfield Stags,0.756,0.765,1.0,1.0,0.3227513227513228,0.009000000000000008,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,NCAAW,401927939,moneyline,Howard Bison,0.846,0.8119,1.0,1.0,0.18203309692671388,-0.03410000000000002,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,NCAAW,401918745,moneyline,Lindenwood Lions,0.285,0.2362,1.0,0.0,-1.0,-0.04879999999999998,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,NHL,401892855,moneyline,San Jose Sharks,0.386,,1.0,1.0,1.5906735751295336,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,NCAAW,401918788,moneyline,Omaha Mavericks,0.365,0.3467,1.0,0.0,-1.0,-0.018299999999999983,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,CFB,401869533,moneyline,Texas Tech Red Raiders,0.447,0.485,1.0,0.0,-1.0,0.03799999999999998,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,NHL,401892856,moneyline,St. Louis Blues,0.71,,1.0,1.0,0.40845070422535223,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,CFB,401874049,moneyline,New Mexico Lobos,0.75,0.755,1.0,1.0,0.33333333333333326,0.0050000000000000044,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,NBA,401909451,moneyline,San Antonio Spurs,0.747,0.745,1.0,1.0,0.3386880856760375,-0.0020000000000000018,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,NCAAM,401917557,moneyline,Loyola Marymount Lions,0.599,0.615,1.0,0.0,-1.0,0.016000000000000014,True,entry = market prob at entry (no vig); pnl at fair odds
+20261204,GW,models,NHL,401892858,moneyline,Seattle Kraken,0.359,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NCAAM,401921090,moneyline,Bucknell Bison,0.352,0.37129999999999996,1.0,1.0,1.8409090909090913,0.019299999999999984,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NCAAW,401913012,moneyline,Rutgers Scarlet Knights,0.7,0.7376,1.0,1.0,0.4285714285714286,0.03760000000000008,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NCAAM,401921012,moneyline,Kansas City Roos,0.559,0.605,1.0,0.0,-1.0,0.04599999999999993,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NBA,401937079,moneyline,Boston Celtics,0.647,0.645,1.0,1.0,0.5455950540958268,-0.0020000000000000018,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NCAAM,401924707,moneyline,Hofstra Pride,0.306,0.33499999999999996,1.0,1.0,2.2679738562091503,0.02899999999999997,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NCAAM,401921269,moneyline,Manhattan Jaspers,0.678,0.675,1.0,1.0,0.47492625368731556,-0.0030000000000000027,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NCAAW,401912512,moneyline,James Madison Dukes,0.558,0.5871,1.0,1.0,0.7921146953405016,0.029099999999999904,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NHL,401892883,moneyline,Boston Bruins,0.42,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NHL,401892881,moneyline,Vegas Golden Knights,0.505,,1.0,1.0,0.9801980198019802,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NHL,401892889,moneyline,Edmonton Oilers,0.407,,1.0,1.0,1.4570024570024573,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NHL,401892888,moneyline,Nashville Predators,0.567,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NCAAW,401903562,moneyline,Washington State Cougars,0.715,0.675,1.0,0.0,-1.0,-0.039999999999999925,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NBA,401937080,moneyline,San Antonio Spurs,0.755,0.785,1.0,1.0,0.32450331125827825,0.030000000000000027,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NCAAW,401917745,moneyline,San Francisco Dons,0.632,0.6866,1.0,1.0,0.5822784810126582,0.05459999999999998,True,entry = market prob at entry (no vig); pnl at fair odds
+20261208,GW,models,NHL,401892890,moneyline,San Jose Sharks,0.548,,1.0,1.0,0.824817518248175,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NCAAM,401925951,moneyline,Weber State Wildcats,0.256,0.205,1.0,1.0,2.90625,-0.05100000000000002,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NCAAW,401915771,moneyline,Duquesne Dukes,0.8,0.8259,1.0,1.0,0.25,0.025899999999999923,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NCAAM,401918982,moneyline,Coastal Carolina Chanticleers,0.28,0.30500000000000005,1.0,1.0,2.571428571428571,0.025000000000000022,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NCAAM,401921161,moneyline,James Madison Dukes,0.621,0.645,1.0,1.0,0.6103059581320451,0.02400000000000002,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NCAAM,401911266,moneyline,Siena Saints,0.455,0.4406,1.0,1.0,1.1978021978021975,-0.014400000000000024,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NCAAW,401911744,moneyline,UConn Huskies,0.675,0.5891,1.0,0.0,-1.0,-0.08590000000000009,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NHL,401892891,moneyline,New Jersey Devils,0.658,,1.0,1.0,0.519756838905775,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NCAAW,401915968,moneyline,SMU Mustangs,0.442,0.45730000000000004,1.0,0.0,-1.0,0.015300000000000036,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NHL,401892892,moneyline,Dallas Stars,0.638,,1.0,1.0,0.567398119122257,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NCAAW,401923135,moneyline,Utah State Aggies,0.167,0.18089999999999995,1.0,0.0,-1.0,0.01389999999999994,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NCAAW,401918823,moneyline,Air Force Falcons,0.767,0.7071,1.0,1.0,0.30378096479791394,-0.059900000000000064,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NHL,401892893,moneyline,San Jose Sharks,0.396,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261209,GW,models,NCAAM,401921743,moneyline,BYU Cougars,0.626,0.6188,1.0,0.0,-1.0,-0.007199999999999984,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NCAAW,401920012,moneyline,Southern Illinois Salukis,0.525,0.592,1.0,1.0,0.9047619047619047,0.06699999999999995,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NHL,401892926,moneyline,Ottawa Senators,0.616,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NCAAW,401918615,moneyline,SE Louisiana Lady Lions,0.675,0.6617,1.0,0.0,-1.0,-0.01330000000000009,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NHL,401892927,moneyline,Florida Panthers,0.558,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NBA,401910107,moneyline,Boston Celtics,0.776,0.796,1.0,1.0,0.28865979381443285,0.020000000000000018,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NCAAM,401920764,moneyline,Belmont Bruins,0.495,0.4901,1.0,1.0,1.0202020202020203,-0.0049000000000000155,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NBA,401910108,moneyline,Miami Heat,0.719,0.755,1.0,1.0,0.3908205841446455,0.03600000000000003,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NFL,401873123,moneyline,Jacksonville Jaguars,0.72,0.695,1.0,1.0,0.38888888888888884,-0.025000000000000022,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NBA,401910113,moneyline,Minnesota Timberwolves,0.655,0.655,1.0,1.0,0.5267175572519083,0.0,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NCAAM,401925945,moneyline,Denver Pioneers,0.43,0.45499999999999996,1.0,0.0,-1.0,0.024999999999999967,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NHL,401892929,moneyline,Colorado Avalanche,0.579,,1.0,0.0,-1.0,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NCAAW,401921622,moneyline,UC Irvine Anteaters,0.782,0.83,1.0,0.0,-1.0,0.04799999999999993,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NBA,401910114,moneyline,Los Angeles Lakers,0.693,0.7178,1.0,1.0,0.44300144300144306,0.024800000000000044,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NCAAM,401921737,moneyline,Arizona State Sun Devils,0.472,0.5099,1.0,0.0,-1.0,0.037900000000000045,True,entry = market prob at entry (no vig); pnl at fair odds
+20261214,GW,models,NHL,401892930,moneyline,San Jose Sharks,0.663,,1.0,1.0,0.5082956259426847,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,CFB,401874403,moneyline,Tulsa Golden Hurricane (neutral),0.641,0.615,1.0,1.0,0.5600624024960998,-0.026000000000000023,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NCAAW,401918790,moneyline,Omaha Mavericks,0.164,0.14,1.0,0.0,-1.0,-0.023999999999999994,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NCAAM,401920909,moneyline,Duquesne Dukes,0.757,0.765,1.0,0.0,-1.0,0.008000000000000007,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NCAAM,401912713,moneyline,NC State Wolfpack (neutral),0.514,0.545,1.0,0.0,-1.0,0.031000000000000028,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NCAAW,401913882,moneyline,Wichita State Shockers,0.814,0.8109,1.0,1.0,0.22850122850122867,-0.0030999999999999917,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NCAAW,401918733,moneyline,St. Thomas Tommies,0.687,0.6699999999999999,1.0,0.0,-1.0,-0.017000000000000126,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NHL,401892932,moneyline,Buffalo Sabres,0.593,,1.0,1.0,0.6863406408094437,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NHL,401892931,moneyline,Boston Bruins,0.511,,1.0,1.0,0.9569471624266144,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NHL,401892933,moneyline,Detroit Red Wings,0.504,,1.0,1.0,0.9841269841269842,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NBA,401910115,moneyline,Cleveland Cavaliers,0.366,0.425,1.0,0.0,-1.0,0.059,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NCAAM,401926872,moneyline,Milwaukee Panthers,0.377,0.365,1.0,0.0,-1.0,-0.01200000000000001,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NCAAM,401920375,moneyline,UC San Diego Tritons,0.315,0.2822,1.0,0.0,-1.0,-0.032799999999999996,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NHL,401892937,moneyline,Winnipeg Jets,0.457,,1.0,1.0,1.1881838074398248,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,CFB,401874404,moneyline,North Texas Mean Green (neutral),0.793,0.815,1.0,1.0,0.26103404791929385,0.02199999999999991,True,entry = market prob at entry (no vig); pnl at fair odds
+20261215,GW,models,NBA,401910116,moneyline,Portland Trail Blazers,0.465,0.465,1.0,0.0,-1.0,0.0,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NCAAM,401922513,moneyline,Murray State Racers,0.788,0.795,1.0,,,0.007000000000000006,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NCAAW,401918616,moneyline,Alabama State Lady Hornets,0.738,0.7376,1.0,,,-0.00039999999999995595,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NBA,401910131,moneyline,Philadelphia 76ers,0.723,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NBA,401910130,moneyline,Indiana Pacers,0.455,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NCAAW,401920319,moneyline,SE Louisiana Lady Lions,0.55,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NHL,401892947,moneyline,Tampa Bay Lightning,0.685,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NHL,401892946,moneyline,Boston Bruins,0.539,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NHL,401892948,moneyline,Toronto Maple Leafs,0.333,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NCAAM,401928809,moneyline,North Dakota Fighting Hawks,0.52,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NHL,401892952,moneyline,Dallas Stars,0.505,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NFL,401873124,moneyline,San Francisco 49ers,0.836,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NCAAM,401924957,moneyline,Nicholls Colonels,0.197,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NBA,401910132,moneyline,Atlanta Hawks,0.382,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NCAAM,401911528,moneyline,UC Davis Aggies,0.669,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261217,GW,models,NCAAW,401915988,moneyline,Arizona State Sun Devils,0.806,,1.0,,,,True,entry = market prob at entry (no vig); pnl at fair odds
+20261201,Challenge-Claude,challenge,,KXNCAAMBGAME-26DEC01JACUCF-JAC Jacksonville to win at UCF,kalshi,Yes,,0.05,,0.0,,,True,closing price is a proxy per ledger notes
+20261201,Challenge-Claude,challenge,,KXNCAAMBGAME-26DEC01SELAGW-SELA SE Louisiana to win at George Washington,kalshi,Yes,,0.045,,0.0,,,True,closing price is a proxy per ledger notes
+20261201,Challenge-GPT,challenge,,"NCAAW Murray State at UAB, UAB to win",kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261201,Challenge-GPT,challenge,,"NCAAM Little Rock at Jacksonville State, Jacksonville State to win",kalshi,Yes,,,,1.0,,,True,closing price is a proxy per ledger notes
+20261201,Challenge-GPT,challenge,,"NCAAM Florida State at Tennessee, Tennessee to win",kalshi,Yes,,,,1.0,,,True,closing price is a proxy per ledger notes
+20261201,Challenge-GPT,challenge,,"NCAAW Florida A&M at Stetson, Stetson to win",kalshi,Yes,,,,1.0,,,True,closing price is a proxy per ledger notes
+20261202,Challenge-Claude,challenge,,KXNCAAMBGAME (ticker not read) Maryland Eastern Shore to win at Stony Brook,kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261202,Challenge-Claude,challenge,,KXNCAAMBGAME (ticker not read) West Florida to win at South Florida,kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261203,Challenge-Claude,challenge,,KXNCAAWBGAME-26DEC03TCUMEM-MEM Memphis to win vs TCU (women),kalshi,Yes,,0.06,,0.0,,,True,closing price is a proxy per ledger notes
+20261203,Challenge-Claude,challenge,,KXNCAAWBGAME-26DEC03CSBUCSB-CSB Cal State Bakersfield to win at UC Santa Barbara (women),kalshi,Yes,,0.025,,0.0,,,True,closing price is a proxy per ledger notes
+20261204,Challenge-Claude,challenge,,KXNCAAWBGAME (ticker not read) Yale to win at Gonzaga (women),kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261204,Challenge-Claude,challenge,,KXNCAAWBGAME (ticker not read) Providence to win at St. John's (women),kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261204,Challenge-GPT,challenge,,"NCAAW Hofstra at Prairie View A&M, Prairie View A&M to win",kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261204,Challenge-GPT,challenge,,"NCAAW Hampton at Howard, Hampton to win",kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261204,Challenge-GPT,challenge,,"NCAAM Sacred Heart at Marist, Marist to win",kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261204,Challenge-GPT,challenge,,"NCAAM Lafayette at Fairleigh Dickinson, Fairleigh Dickinson to win",kalshi,Yes,,,,1.0,,,True,closing price is a proxy per ledger notes
+20261204,Challenge-GPT,challenge,,"NCAAW South Alabama at North Florida, North Florida to win",kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261204,Challenge-GPT,challenge,,"NCAAW Yale at Gonzaga, Yale to win",kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261205,Challenge-Claude,challenge,,KXNCAAMBGAME (ticker not read) App State to win at Kentucky,kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261205,Challenge-Claude,challenge,,"KXNCAAMBGAME (ticker not read) Florida A&M to win vs Tennessee State (neutral, Washington D.C.)",kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261205,Challenge-Claude,challenge,,"NCAAM UMass Lowell at Boston College, UMass Lowell to win",kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261205,Challenge-Claude,challenge,,"NCAAM Southern Miss at Oregon State, Southern Miss to win",kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
+20261205,Challenge-Claude,challenge,,"NCAAM LIU at George Washington, LIU to win",kalshi,Yes,,,,0.0,,,True,closing price is a proxy per ledger notes
